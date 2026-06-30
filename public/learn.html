@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PromptSmart — Learn</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav class="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo">Prompt<span>Smart</span></a>
+    <div class="nav__links">
+      <a href="index.html">Home</a>
+      <a href="learn.html">Learn</a>
+      <a href="apply.html">Apply</a>
+      <a href="assess.html">Assess</a>
+      <a href="references.html">References</a>
+    </div>
+    <button class="nav__burger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<main class="page">
+
+  <!-- Page header -->
+  <div class="fade-in" style="margin-bottom:2rem;">
+    <p style="font-size:.85rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--primary-mid);margin-bottom:.4rem;">📖 Section 1 of 4</p>
+    <h1 style="font-size:2.2rem;font-weight:900;color:var(--primary);margin-bottom:.5rem;">Learn</h1>
+    <p style="color:var(--text-muted);max-width:640px;">Understand what makes a prompt effective, study the CRAFT framework, and see real examples applied to university tasks.</p>
+  </div>
+
+  <!-- ── 1. What is a Prompt? ── -->
+  <section class="fade-in" style="margin-bottom:2.5rem;">
+    <h2 class="section-title">1. What Is a Prompt?</h2>
+    <div class="card">
+      <p>A <strong>prompt</strong> is any instruction, question, or piece of text you give to an AI tool to tell it what to do. It is the primary interface between you and systems like ChatGPT, Claude, or Gemini.</p>
+      <p style="margin-top:.75rem;">The quality of a prompt has a <strong>direct impact</strong> on the quality of the response. A vague, one-sentence prompt gives the AI almost nothing to work with. A clear, structured prompt gives the AI exactly what it needs to produce a useful, accurate, well-formatted output.</p>
+    </div>
+
+    <h3 style="margin:1.5rem 0 .75rem;font-weight:700;color:var(--primary);">Weak vs. Strong — Quick Comparison</h3>
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>❌ Weak Prompt</th>
+          <th>✅ Strong Prompt</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="weak">"Write about climate change."</td>
+          <td class="strong">"You are an environmental science tutor. Write a 300-word summary of the main causes of climate change for a first-year university student. Use clear, non-technical language and organise the response under three bullet-point headings."</td>
+        </tr>
+        <tr>
+          <td class="weak">"Help me study."</td>
+          <td class="strong">"Act as a study coach. I have an exam on macroeconomics in 3 days. Create a prioritised 3-day study plan with daily goals, suggested resources, and one practice question per topic."</td>
+        </tr>
+        <tr>
+          <td class="weak">"Tell me about the French Revolution."</td>
+          <td class="strong">"You are a history professor. I am a second-year student preparing for an exam on modern European history. Summarise the main causes, key events, and long-term consequences of the French Revolution as three short paragraphs (80–100 words each). Use academic but accessible language."</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <hr class="section-divider" />
+
+  <!-- ── 2. The CRAFT Framework ── -->
+  <section class="fade-in" style="margin-bottom:2.5rem;">
+    <h2 class="section-title">2. The CRAFT Framework</h2>
+    <p class="section-sub">A simple, memorable structure for writing effective prompts every time.</p>
+
+    <div class="craft-grid">
+      <div class="craft-card craft-c">
+        <div class="craft-letter">C</div>
+        <div class="craft-name">Context</div>
+        <div class="craft-desc">Provide background. Who are you? What is the topic? What is the situation?</div>
+      </div>
+      <div class="craft-card craft-r">
+        <div class="craft-letter">R</div>
+        <div class="craft-name">Role</div>
+        <div class="craft-desc">Tell the AI what persona to adopt. "Act as a tutor / editor / researcher."</div>
+      </div>
+      <div class="craft-card craft-a">
+        <div class="craft-letter">A</div>
+        <div class="craft-name">Action</div>
+        <div class="craft-desc">State clearly what you want done. Use verbs: summarise, explain, create, compare.</div>
+      </div>
+      <div class="craft-card craft-f">
+        <div class="craft-letter">F</div>
+        <div class="craft-name">Format</div>
+        <div class="craft-desc">Specify output structure: bullet points, numbered list, table, 200 words, Q&amp;A.</div>
+      </div>
+      <div class="craft-card craft-t">
+        <div class="craft-letter">T</div>
+        <div class="craft-name">Tone</div>
+        <div class="craft-desc">Set the tone (formal, friendly, academic) and any constraints (max length, no jargon).</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 3. Annotated Example ── -->
+  <section class="fade-in" style="margin-bottom:2.5rem;">
+    <h2 class="section-title">3. A Prompt with All Five Elements</h2>
+    <p style="color:var(--text-muted);margin-bottom:1rem;">Each CRAFT element is tagged below. In practice, just write them naturally in a single paragraph.</p>
+
+    <div class="prompt-box">
+      "<span class="prompt-tag tag-r">R</span> You are a university writing tutor.
+      <span class="prompt-tag tag-c">C</span> I am a second-year sociology student preparing a 1,500-word argumentative essay on social media's effect on youth mental health.
+      <span class="prompt-tag tag-a">A</span> Create an essay outline
+      <span class="prompt-tag tag-f">F</span> using five numbered headings with two sub-points each.
+      <span class="prompt-tag tag-t">T</span> Use an academic tone and avoid informal language."
+    </div>
+
+    <div class="info-note">
+      <span class="info-note__icon">💡</span>
+      <span>You don't need to write "C:", "R:" etc. in real prompts — just make sure all five elements are naturally included in the text.</span>
+    </div>
+  </section>
+
+  <hr class="section-divider" />
+
+  <!-- ── 4. Common Mistakes ── -->
+  <section class="fade-in" style="margin-bottom:2.5rem;">
+    <h2 class="section-title">4. Common Mistakes to Avoid</h2>
+    <div class="mistake-grid">
+      <div class="mistake-card">
+        <div class="mistake-icon">🌫️</div>
+        <div class="mistake-title">Too Vague</div>
+        <div class="mistake-desc">"Help me with my assignment" gives the AI no useful information and produces a generic response.</div>
+      </div>
+      <div class="mistake-card">
+        <div class="mistake-icon">🧩</div>
+        <div class="mistake-title">Asking Too Much at Once</div>
+        <div class="mistake-desc">Break complex tasks into separate prompts. One task per prompt produces better results.</div>
+      </div>
+      <div class="mistake-card">
+        <div class="mistake-icon">📄</div>
+        <div class="mistake-title">No Format Specified</div>
+        <div class="mistake-desc">Without format instructions, the AI guesses — and often guesses wrong. Always say what shape you want.</div>
+      </div>
+      <div class="mistake-card">
+        <div class="mistake-icon">🙈</div>
+        <div class="mistake-title">Skipping Context</div>
+        <div class="mistake-desc">Not saying who you are or what your goal is forces the AI to make assumptions that may not match your needs.</div>
+      </div>
+      <div class="mistake-card">
+        <div class="mistake-icon">🔄</div>
+        <div class="mistake-title">Accepting the First Output</div>
+        <div class="mistake-desc">The first response is rarely the best. Follow-up and refine. "Make it shorter and more formal" dramatically improves results.</div>
+      </div>
+      <div class="mistake-card">
+        <div class="mistake-icon">🎭</div>
+        <div class="mistake-title">Forgetting the Role</div>
+        <div class="mistake-desc">Without a role instruction, the AI responds as a generalist. A role focuses the AI's expertise and tone significantly.</div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="section-divider" />
+
+  <!-- ── 5. Domain-Specific Examples ── -->
+  <section class="fade-in" style="margin-bottom:2.5rem;">
+    <h2 class="section-title">5. Prompt Examples for University Tasks</h2>
+    <table class="example-table">
+      <thead>
+        <tr>
+          <th>Task</th>
+          <th>Effective Prompt Example</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="task-col">📝 Essay Planning</td>
+          <td>"Act as an academic writing tutor. I am writing a 2,000-word essay arguing that universal basic income would reduce poverty. Create a structured outline with an introduction, three main argument sections (each with two supporting points), a counter-argument, and a conclusion. Use formal academic tone."</td>
+        </tr>
+        <tr>
+          <td class="task-col">🔍 Literature Review</td>
+          <td>"You are a research librarian. I am conducting a literature review on the psychological effects of social isolation in elderly populations. Summarise five key themes that appear frequently in academic research on this topic. Present each theme in 2–3 sentences and suggest a search term for finding related papers."</td>
+        </tr>
+        <tr>
+          <td class="task-col">🧠 Exam Prep</td>
+          <td>"Act as a quiz master for a second-year economics course. Create 10 multiple-choice questions on supply and demand elasticity, including four answer options for each question and an answer key at the end. Difficulty level: intermediate."</td>
+        </tr>
+        <tr>
+          <td class="task-col">✍️ Writing Feedback</td>
+          <td>"You are a critical but constructive academic editor. Review the following paragraph from my history essay for clarity, argument strength, and academic tone. Provide specific suggestions for improvement in bullet-point format. [Paste paragraph here]"</td>
+        </tr>
+        <tr>
+          <td class="task-col">📊 Data Analysis</td>
+          <td>"Act as a statistics tutor. I have collected survey data from 80 university students on their daily screen time and sleep quality. Explain what statistical test I should use to analyse the relationship between these two variables, why it is appropriate, and how to interpret the result."</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- ── Video Placeholder ── -->
+  <section class="fade-in">
+    <div class="card" style="text-align:center;padding:2.5rem;border:2px dashed var(--border);">
+      <p style="font-size:2.5rem;margin-bottom:.75rem;">🎬</p>
+      <h3 style="color:var(--primary);margin-bottom:.5rem;">Explainer Video</h3>
+      <p style="color:var(--text-muted);font-size:.9rem;max-width:480px;margin:0 auto .75rem;">
+        A 3-minute animated video walkthrough of the CRAFT framework with real examples is embedded on the Google Sites version of this page. Created using Canva with AI voiceover.
+      </p>
+      <span style="font-size:.8rem;background:var(--primary-light);color:var(--primary);padding:.3rem .8rem;border-radius:50px;font-weight:600;">AI Tool: Canva (Magic Write + AI Voiceover)</span>
+    </div>
+  </section>
+
+  <!-- Next page CTA -->
+  <div style="display:flex;justify-content:flex-end;margin-top:3rem;">
+    <a href="apply.html" class="btn btn--blue">Next: Apply → Practice Activities</a>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p><strong>PromptSmart</strong> · AI For Everyone · Deniz Meriç · 2026</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

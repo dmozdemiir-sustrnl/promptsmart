@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PromptSmart — Apply</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav class="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo">Prompt<span>Smart</span></a>
+    <div class="nav__links">
+      <a href="index.html">Home</a>
+      <a href="learn.html">Learn</a>
+      <a href="apply.html">Apply</a>
+      <a href="assess.html">Assess</a>
+      <a href="references.html">References</a>
+    </div>
+    <button class="nav__burger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<main class="page">
+
+  <!-- Page header -->
+  <div class="fade-in" style="margin-bottom:2rem;">
+    <p style="font-size:.85rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--primary-mid);margin-bottom:.4rem;">✏️ Section 2 of 4</p>
+    <h1 style="font-size:2.2rem;font-weight:900;color:var(--primary);margin-bottom:.5rem;">Apply</h1>
+    <p style="color:var(--text-muted);max-width:640px;">Practice writing better prompts. Complete both activities before revealing the suggested answers.</p>
+  </div>
+
+  <div class="info-note fade-in">
+    <span class="info-note__icon">💡</span>
+    <span>Try each activity yourself first — even if your answer isn't perfect, the act of thinking it through is what builds the skill.</span>
+  </div>
+
+  <!-- ════════════════════════════════════════════════════════
+       ACTIVITY 1: Prompt Makeover
+  ════════════════════════════════════════════════════════ -->
+  <section style="margin-top:2.5rem;" class="fade-in">
+    <h2 class="section-title">Activity 1 — Prompt Makeover</h2>
+    <p class="section-sub">Each prompt below is weak. Rewrite it using the CRAFT framework, then reveal the suggested improved version.</p>
+
+    <!-- Prompt A -->
+    <div class="activity-card">
+      <div class="activity-card__header">
+        <span class="activity-card__label">
+          <span style="background:var(--primary);color:#fff;border-radius:50%;width:1.5rem;height:1.5rem;display:inline-flex;align-items:center;justify-content:center;font-size:.8rem;">A</span>
+          Prompt to Improve
+        </span>
+        <span style="font-size:.8rem;color:var(--text-muted);">Missing: Role, Context, Format, Tone</span>
+      </div>
+      <div class="activity-card__body">
+        <div class="prompt-weak">"Explain photosynthesis."</div>
+        <p class="prompt-hint">Think about: Who is the audience? What level of detail? What format is needed?</p>
+        <label class="textarea-label" for="answerA">Your improved prompt:</label>
+        <textarea class="prompt-input" id="answerA" placeholder="Write your improved version here using the CRAFT framework…" rows="4"></textarea>
+        <button class="reveal-btn" onclick="reveal('answerA-reveal', this)">
+          <span>👁 See Suggested Answer</span>
+        </button>
+        <div class="answer-box" id="answerA-reveal">
+          "You are a biology tutor. Explain the process of photosynthesis to a first-year university student with no prior biology background. Use a step-by-step numbered list, include a simple analogy, and keep the explanation under 250 words. Use plain, friendly language."
+        </div>
+      </div>
+    </div>
+
+    <!-- Prompt B -->
+    <div class="activity-card">
+      <div class="activity-card__header">
+        <span class="activity-card__label">
+          <span style="background:var(--primary);color:#fff;border-radius:50%;width:1.5rem;height:1.5rem;display:inline-flex;align-items:center;justify-content:center;font-size:.8rem;">B</span>
+          Prompt to Improve
+        </span>
+        <span style="font-size:.8rem;color:var(--text-muted);">Missing: Recipient, Purpose, Tone, Length</span>
+      </div>
+      <div class="activity-card__body">
+        <div class="prompt-weak">"Write me an email."</div>
+        <p class="prompt-hint">Think about: To whom? About what? What tone should it use? How long?</p>
+        <label class="textarea-label" for="answerB">Your improved prompt:</label>
+        <textarea class="prompt-input" id="answerB" placeholder="Write your improved version here using the CRAFT framework…" rows="4"></textarea>
+        <button class="reveal-btn" onclick="reveal('answerB-reveal', this)">
+          <span>👁 See Suggested Answer</span>
+        </button>
+        <div class="answer-box" id="answerB-reveal">
+          "Write a formal email from a third-year computer science student to their academic supervisor requesting a one-week extension on a group project report. The reason is that one team member was ill for five days. Keep the email polite, professional, and under 150 words."
+        </div>
+      </div>
+    </div>
+
+    <!-- Prompt C -->
+    <div class="activity-card">
+      <div class="activity-card__header">
+        <span class="activity-card__label">
+          <span style="background:var(--primary);color:#fff;border-radius:50%;width:1.5rem;height:1.5rem;display:inline-flex;align-items:center;justify-content:center;font-size:.8rem;">C</span>
+          Prompt to Improve
+        </span>
+        <span style="font-size:.8rem;color:var(--text-muted);">Missing: All five CRAFT elements</span>
+      </div>
+      <div class="activity-card__body">
+        <div class="prompt-weak">"Tell me about the French Revolution."</div>
+        <p class="prompt-hint">Think about: Purpose? Scope? Audience level? Output format?</p>
+        <label class="textarea-label" for="answerC">Your improved prompt:</label>
+        <textarea class="prompt-input" id="answerC" placeholder="Write your improved version here using the CRAFT framework…" rows="4"></textarea>
+        <button class="reveal-btn" onclick="reveal('answerC-reveal', this)">
+          <span>👁 See Suggested Answer</span>
+        </button>
+        <div class="answer-box" id="answerC-reveal">
+          "You are a history professor. I am a second-year history student preparing for an exam on modern European history. Summarise the main causes, key events, and long-term consequences of the French Revolution. Present this as three short paragraphs (one for each sub-topic), each 80–100 words. Use academic but accessible language."
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="section-divider" />
+
+  <!-- ════════════════════════════════════════════════════════
+       ACTIVITY 2: Compare AI Outputs
+  ════════════════════════════════════════════════════════ -->
+  <section class="fade-in">
+    <h2 class="section-title">Activity 2 — Compare AI Outputs</h2>
+    <p class="section-sub">Both outputs below were generated on the same topic using different prompts. Read them, then answer the three tasks.</p>
+
+    <div style="background:var(--primary-light);border-radius:var(--radius);padding:1rem 1.4rem;margin-bottom:1.5rem;font-weight:600;color:var(--primary);">
+      📌 Topic: Evidence-based study techniques for university exams
+    </div>
+
+    <div class="outputs-grid">
+      <div class="output-box output-box--a">
+        <h4>Output A</h4>
+        <p>Study techniques vary. Some students like to read their notes. Others prefer flashcards. Getting enough sleep is important. Practice questions can help. Time management matters too.</p>
+      </div>
+      <div class="output-box output-box--b">
+        <h4>Output B</h4>
+        <p>As a cognitive psychology researcher, I recommend five evidence-based study strategies for university exam preparation:</p>
+        <ol style="margin-top:.6rem;padding-left:1.2rem;display:flex;flex-direction:column;gap:.4rem;">
+          <li><strong>Spaced Repetition</strong> — Review material at increasing intervals (Day 1, Day 3, Day 7) to strengthen long-term retention.</li>
+          <li><strong>Active Recall</strong> — Test yourself using flashcards or past papers rather than re-reading notes.</li>
+          <li><strong>Pomodoro Technique</strong> — Study in 25-minute focused blocks with 5-minute breaks.</li>
+          <li><strong>Elaborative Interrogation</strong> — Ask yourself "why" and "how" to deepen conceptual understanding.</li>
+          <li><strong>Sleep Consolidation</strong> — Aim for 7–9 hours before an exam; sleep is critical for memory consolidation.</li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="card" style="margin-bottom:1.5rem;">
+      <ol class="compare-questions">
+        <li>
+          <p>Which output was generated by a weak, vague prompt? Which came from a well-structured prompt? List three specific clues that tell you which is which.</p>
+          <textarea class="prompt-input" placeholder="Your answer…" rows="3"></textarea>
+          <button class="reveal-btn" onclick="reveal('compare-1', this)"><span>👁 See Answer</span></button>
+          <div class="answer-box" id="compare-1">
+            <strong>Output A</strong> came from a weak prompt (e.g., "Tell me about study techniques"). <strong>Output B</strong> came from a well-structured prompt. Clues: (1) Output B adopts a specific expert role (cognitive psychology researcher), giving it credibility and focus. (2) Output B uses a clear numbered format that is easy to read and act on. (3) Output B provides named, research-based techniques with brief explanations of why they work — Output A is vague and general with no specifics.
+          </div>
+        </li>
+        <li>
+          <p>Write what you think the strong prompt looked like. Use all five CRAFT elements in your version.</p>
+          <textarea class="prompt-input" placeholder="Write the prompt that would have produced Output B…" rows="4"></textarea>
+          <button class="reveal-btn" onclick="reveal('compare-2', this)"><span>👁 See Answer</span></button>
+          <div class="answer-box" id="compare-2">
+            <strong>Sample strong prompt:</strong> "You are a cognitive psychology researcher [R]. I am a university student preparing for exams next week [C]. List five evidence-based study strategies [A] in a numbered format, with a one-sentence explanation of why each one works scientifically [F]. Use clear, practical language [T]."
+          </div>
+        </li>
+        <li>
+          <p>What specific elements make Output B more useful for a student? Identify at least three.</p>
+          <textarea class="prompt-input" placeholder="Your answer…" rows="3"></textarea>
+          <button class="reveal-btn" onclick="reveal('compare-3', this)"><span>👁 See Answer</span></button>
+          <div class="answer-box" id="compare-3">
+            Output B is more useful because: (1) It uses a numbered list, making it easy to scan and use as a checklist. (2) Each technique has a proper name (e.g., "Spaced Repetition") that students can research further. (3) It provides a scientific rationale for each technique, helping students understand why it works. (4) The expert role adds credibility to the recommendations. (5) It gives specific, actionable detail (e.g., Day 1, Day 3, Day 7) rather than generic advice.
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Next page CTA -->
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-top:3rem;">
+    <a href="learn.html" class="btn btn--ghost">← Back to Learn</a>
+    <a href="assess.html" class="btn btn--blue">Next: Take the Quiz →</a>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p><strong>PromptSmart</strong> · AI For Everyone · Deniz Meriç · 2026</p>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/apply.js"></script>
+</body>
+</html>
